@@ -22,3 +22,5 @@ Assignment No. 1: GitHub Basics
 Thank you!
 ## My Goal
 My goal is to become a Cyber Security expert and protect systems from cyber attacks.
+## Fun Fact
+I completed my first GitHub assignment using only my mobile phone.
