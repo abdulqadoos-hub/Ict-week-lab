@@ -1,5 +1,5 @@
 # Ict-week-lab
-# ICT Week Lab - ITEC411 Cyber Security
+# ICT Week Lab - COMP113 Cyber Security
 
 Hi, My name is Abdul Qadoos
 I am a student of BSCYS, 1st Semester at Minhaj University Lahore.
