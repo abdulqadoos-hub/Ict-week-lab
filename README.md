@@ -20,3 +20,5 @@ Assignment No. 1: GitHub Basics
 4. How to create a branch and open a Pull Request
 
 Thank you!
+## My Goal
+My goal is to become a Cyber Security expert and protect systems from cyber attacks.
